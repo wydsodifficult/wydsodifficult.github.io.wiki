@@ -5,7 +5,6 @@
 ### Make the following changes depending if in Operations or Employees
 1. Title of the Page
 2. Navbar Loaded
-3. Sidebar Nav items
 ***
 * Loads in jquery in the head
 * Loads the footer for consistency
