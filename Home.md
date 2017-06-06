@@ -1,4 +1,25 @@
 Welcome to the wydsodifficult.github.io wiki!
 
 # Main Pages:
-[Blank.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Blank.html)
+* [Blank.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Blank.html)
+* [Index.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/index.html)
+* [Settings.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/settings.html)
+## Operations:
+* [Operations-dashboard.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-dashboard.html)
+* [Operations-reports-new.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports-new.html)
+* [Operations-reports.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports.html)
+* [Operations-reports-templates.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports-templates.html)
+* [Operations-jobs.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-jobs.html)
+* [Operations-seats.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-seats.html)
+* [Operations-company.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-company.html)
+***
+## Employees
+* [Employees-dashboard.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-dashboard.html)
+* [Employees-dashboard.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-dashboard.html)
+* [Employees-reports-new.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-reports-new.html)
+* [Employees-reports-mine.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-reports-mine.html)
+* [Employees-profile.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-profile.html)
+* [Employees-reports.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-reports.html)
+* [Employees-jobs.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-jobs.html)
+* [Employees-list.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-list.html)
+* [Employees-company.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-company.html)
