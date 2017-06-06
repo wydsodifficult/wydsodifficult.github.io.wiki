@@ -1,0 +1,1 @@
+added hideNav() from operations-navbar.html and employees-navbar.html to hide the unused sidenavbar on document ready
