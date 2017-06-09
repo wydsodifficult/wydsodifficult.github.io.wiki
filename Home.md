@@ -5,6 +5,7 @@ Welcome to the wydsodifficult.github.io wiki!
 * [Blank.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Blank.html)
 * [Index.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Index.html)
 * [Login.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Login.html)
+* [Register.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
 * [Settings.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/settings.html)
 ## Operations:
 * [Operations-dashboard.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-dashboard.html)
