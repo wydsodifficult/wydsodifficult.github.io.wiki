@@ -15,3 +15,9 @@
 * passMinCheck()
   * Changes elements based on whether or not password is at least 8 characters long
   * Used in [Register.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
+* createCompany()
+  * Run when creating a company initially
+* progressBar(progressDiv, incrementVal)
+  * progressDiv is the id of the progress-bar div
+  * incrementVal is the percent value of how much the progress-bar should increase
+  * Changes the values of a progress-bar when called
