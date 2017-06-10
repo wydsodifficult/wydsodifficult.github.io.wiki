@@ -9,3 +9,9 @@
   * Returns false otherwise
 * initFirebase()
   * Initializes firebase using the appropriate keys
+* passCheck()
+  * Changes elements based on whether or not passwords match up
+  * Used in [Register.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
+* passMinCheck()
+  * Changes elements based on whether or not password is at least 8 characters long
+  * Used in [Register.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
