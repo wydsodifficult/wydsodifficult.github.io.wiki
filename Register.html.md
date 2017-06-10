@@ -11,6 +11,7 @@
 * "password-input": First password entered
 * "password-match": Message that displays if passwords do/do not match
 * "password-confirm": Reentered password to ensure correct
-* "create-button": Button to create user disabled by default
+* "button-company-create": Button to create user disabled by default
+* "progress-bar": Progress of creating company
 ***
 ### Functions
