@@ -6,6 +6,7 @@ Welcome to the wydsodifficult.github.io wiki!
 * [Index.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Index.html)
 * [Login.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Login.html)
 * [Register.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
+* [Create-company-profile.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Create-Company-Profile.html)
 * [Settings.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/settings.html)
 ## Operations:
 * [Operations-dashboard.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-dashboard.html)
