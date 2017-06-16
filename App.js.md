@@ -4,11 +4,15 @@
 
 ***
 ## Functions
+* Firebase Initialization
+  * Initializes firebase using the appropriate keys
 * localStorageCheck()
   * Returns true if HTML5 Local Storage is supported
   * Returns false otherwise
-* initFirebase()
-  * Initializes firebase using the appropriate keys
+* progressBar(progressDiv, incrementVal)
+  * progressDiv is the id of the progress-bar div
+  * incrementVal is the percent value of how much the progress-bar should increase
+  * Changes the values of a progress-bar when called
 * passCheck()
   * Changes elements based on whether or not passwords match up
   * Used in [Register.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
@@ -17,7 +21,7 @@
   * Used in [Register.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
 * createCompany()
   * Run when creating a company initially
-* progressBar(progressDiv, incrementVal)
-  * progressDiv is the id of the progress-bar div
-  * incrementVal is the percent value of how much the progress-bar should increase
-  * Changes the values of a progress-bar when called
+  * Used in [Register.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
+* companyProfileCheck()
+  * Run onKeyUp to determine if fields are filled, once all required fields have data then "Create Profile" button is enabled
+  * Used in [Create-Company-Profile.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Create-Company-Profile.html)
