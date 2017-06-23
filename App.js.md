@@ -22,6 +22,7 @@
 * createCompany()
   * Run when creating a company initially
   * Used in [Register.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
+  * userEmail saved in localStorage
 * companyProfileCheck()
   * Run onKeyUp to determine if fields are filled, once all required fields have data then "Create Profile" button is enabled
   * Used in [Create-Company-Profile.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Create-Company-Profile.html)
@@ -34,3 +35,4 @@
   * Saves in localStorage the following:
     * companyName
     * companyKey
+    * userID
