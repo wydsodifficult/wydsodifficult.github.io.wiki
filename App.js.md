@@ -25,3 +25,12 @@
 * companyProfileCheck()
   * Run onKeyUp to determine if fields are filled, once all required fields have data then "Create Profile" button is enabled
   * Used in [Create-Company-Profile.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Create-Company-Profile.html)
+* createCompanyProfile()
+  * Run when submitting company information and companyProfileCheck() passes
+  * Saves company information in firebase(company/companyID/info)
+  * Saves current userID as firebase(company/companyID/mainUser)
+  * Saves user data in firebase(company/companyID/users/uID) and firebase(user/uID)
+  * Does this by using firebase update
+  * Saves in localStorage the following:
+    * companyName
+    * companyKey
