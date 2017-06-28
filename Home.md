@@ -9,7 +9,7 @@ Welcome to the wydsodifficult.github.io wiki!
 * [Create-company-profile.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Create-Company-Profile.html)
 * [Settings.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/settings.html)
 ## Operations:
-* [Operations-dashboard.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-dashboard.html)
+* [Operations-dashboard.html ~ Ongoing](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-dashboard.html)
 * [Operations-reports-new.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports-new.html)
 * [Operations-reports.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports.html)
 * [Operations-reports-templates.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports-templates.html)
