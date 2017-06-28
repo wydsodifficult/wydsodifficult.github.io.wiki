@@ -1,6 +1,6 @@
 # Register Page
+## Complete except for awaiting data from Payments
 ## This page is shown after a company first pays to sign up the company profile
-***
 ### Features
 * Email only then password and password check
 * If passwords do not match, "Create Account" button is disabled
