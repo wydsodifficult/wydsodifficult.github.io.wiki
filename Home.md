@@ -1,12 +1,12 @@
 Welcome to the wydsodifficult.github.io wiki!
 
 # Main Pages:
-* [App.js](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/app.js)
-* [Blank.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Blank.html)
+* [App.js ~ Ongoing](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/app.js)
+* [Blank.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Blank.html)
 * [Index.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Index.html)
-* [Login.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Login.html)
-* [Register.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
-* [Create-company-profile.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Create-Company-Profile.html)
+* [Login.html ~ 90% Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Login.html)
+* [Register.html ~ Complete awaiting Payments](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
+* [Create-company-profile.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Create-Company-Profile.html)
 * [Settings.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/settings.html)
 ## Operations:
 * [Operations-dashboard.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-dashboard.html)
