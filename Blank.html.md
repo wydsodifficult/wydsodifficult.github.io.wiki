@@ -9,7 +9,7 @@
 * Loads the footer for consistency
 * Loads 3 different navbars depending on which sections you are in: Operations, Employees, or GodMode
     * What is loaded into the nav also depends on which level you are logged in as: 0, 1, 2, 3, etc.
-* Runs checkUser() on page load
+* When the page is loaded, checks is localStorage["WYDuserID"] is equal to currentUser ID, if not runs getUserData()
 ***
 ### Things with ID's
 * "navbar": Navbar loaded in when page is loaded
