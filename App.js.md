@@ -28,6 +28,7 @@
   * Used in [Create-Company-Profile.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Create-Company-Profile.html)
 * createCompanyProfile()
   * Run when submitting company information and companyProfileCheck() passes
+  * Saves # of company seats (default 25) and # of used seats (default 0)
   * Saves company information in firebase(company/companyID/info)
   * Saves current userID as firebase(company/companyID/mainUser)
   * Saves user data in firebase(company/companyID/users/uID) and firebase(user/uID)
@@ -36,3 +37,5 @@
     * companyName
     * companyKey
     * userID
+* getUserData()
+  * Run when user data needs to be saved to localStorage
