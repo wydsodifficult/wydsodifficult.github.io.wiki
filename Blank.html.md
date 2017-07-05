@@ -18,8 +18,3 @@
 * "operations-sidebar": Display = none when in employees view
 * "employees-sidebar": Display = none when in operations view
 * "footer": Footer loaded in when page is loaded
-***
-### Functions
-* checkUser()
-  * Checks if a user is logged in via Firebase
-  * If false redirects page to login.html
