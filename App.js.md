@@ -37,5 +37,29 @@
     * companyName
     * companyKey
     * userID
+* editCompanyProfile()
+  * Only for Access Level 1
+  * onClick
+    * Enables all input fields
+    * hides this button
+    * shows Save Profile and Cancel Changes buttons
+* cancelEditCompanyProfile()
+  * Only for Access Level 1
+  * onClick
+    * Disables all input fields
+    * hides this button and Save Profile button
+    * shows Edit Profile button
+* saveCompanyProfile()
+  * Only for Access Level 1
+  * onClick
+    * Shows loading animation
+    * Saves all inputs to their respective fields in firebase/company/"companyID"/info
+    * If saved correctly then show a toast, save company name as localStorage["WYDuserCompanyName"] and hide loading animation
 * getUserData()
   * Run when user data needs to be saved to localStorage
+* logout()
+  * Run whenever anything with the ID "logout" is clicked
+  * Logs the user out and removes saved localStorage items
+  * Redirects to index
+* getLocalStorage()
+  * Used in debugging to see what is saved in localStorage[]
