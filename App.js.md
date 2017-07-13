@@ -26,6 +26,9 @@
 * companyProfileCheck()
   * Run onKeyUp to determine if fields are filled, once all required fields have data then "Create Profile" button is enabled
   * Used in [Create-Company-Profile.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Create-Company-Profile.html)
+* userProfileCheck()
+  * Run onKeyUp to determine if fields are filled, once all required fields have data then "Add User Info" button is enabled
+  * Used in [Create-Company-Profile.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Operations-Seats.html)
 * createCompanyProfile()
   * Run when submitting company information and companyProfileCheck() passes
   * Saves # of company seats (default 25) and # of used seats (default 0)
@@ -55,11 +58,32 @@
     * Shows loading animation
     * Saves all inputs to their respective fields in firebase/company/"companyID"/info
     * If saved correctly then show a toast, save company name as localStorage["WYDuserCompanyName"] and hide loading animation
+* getSeatedUsers()
+  * Only for Access Level 1
+  * Run to get all of the seated users within a company
+  * Also includes the functionality for when the user needs to add people to seats and delete people from seats
+* addUser()
+  * Only for Access Level 1
+  * Creates an account for the secondary user using a second initialized Firebase.
+  * If successful, then closes Add Seated User Modal and opens Add Seated User Info Modal
+* deleteUserButton()
+  * Only for Access Level 1
+  * Run when user clicks delete and pops up the delete icons for each seated user except the main
+* hideDeleteUserButton()
+  * Only for Access Level 1
+  * Run when user clicks delete again and hides the delete icons
+* addUserInfo()
+  * Only for Access Level 1
+  * Run to save a new seated user's information
 * getUserData()
   * Run when user data needs to be saved to localStorage
 * logout()
   * Run whenever anything with the ID "logout" is clicked
   * Logs the user out and removes saved localStorage items
   * Redirects to index
+* getTodaysDate()
+  * Returns the current date in "year-month-day" ex. 2017-07-11
 * getLocalStorage()
   * Used in debugging to see what is saved in localStorage[]
+* createSecondFB()
+  * Used to create a second Firebase connection to the same app
