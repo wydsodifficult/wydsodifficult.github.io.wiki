@@ -13,9 +13,9 @@ Welcome to the wydsodifficult.github.io wiki!
 * [Operations-reports-new.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports-new.html)
 * [Operations-reports.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports.html)
 * [Operations-reports-templates.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports-templates.html)
-* [Operations-jobs.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-jobs.html)
-* [Operations-seats.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-seats.html)
-* [Operations-company.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-company.html)
+* [Operations-jobs.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-jobs.html)
+* [Operations-seats.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-seats.html)
+* [Operations-company.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-company.html)
 ***
 ## Employees
 * [Employees-dashboard.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-dashboard.html)
