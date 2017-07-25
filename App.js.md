@@ -13,6 +13,7 @@
   * progressDiv is the id of the progress-bar div
   * incrementVal is the percent value of how much the progress-bar should increase
   * Changes the values of a progress-bar when called
+#### Register
 * passCheck()
   * Changes elements based on whether or not passwords match up
   * Used in [Register.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
@@ -23,6 +24,7 @@
   * Run when creating a company initially
   * Used in [Register.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
   * userEmail saved in localStorage
+#### Company Profile
 * companyProfileCheck()
   * Run onKeyUp to determine if fields are filled, once all required fields have data then "Create Profile" button is enabled
   * Used in [Create-Company-Profile.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Create-Company-Profile.html)
@@ -58,6 +60,7 @@
     * Shows loading animation
     * Saves all inputs to their respective fields in firebase/company/"companyID"/info
     * If saved correctly then show a toast, save company name as localStorage["WYDuserCompanyName"] and hide loading animation
+#### Company Seats
 * getSeatedUsers()
   * Only for Access Level 1
   * Run to get all of the seated users within a company
@@ -75,9 +78,64 @@
 * addUserInfo()
   * Only for Access Level 1
   * Run to save a new seated user's information
+#### Company Jobs
+* getActiveJobs()
+  * Run when initially landing on Operations-jobs page
+  * Shows all current active jobs
+  * If Access Level < 3, shows "Add Job" and "Switch" Buttons
+  * Queries Firebase and creates a table of all active jobs
+    * Column 1 is the job name
+    * Column 2 is the job number
+    * Column 3 is an icon that opens a modal that shows more information
+* switchJobView()
+  * Only for Access Level < 3
+  * Switches the main view between Active and Inactive Jobs when clicked
+  * When run, queries Firebase and creates a table
+  * May cause lots of data poll later on
+* sortJobsTable(n)
+  * n is the column number that is being sorted. Ex: sortJobsTable(1) for Job Number Column
+  * Sorts the specific column of the table header that is clicked
+  * Only works for Job Name and Job Number Columns
+* addJobButton()
+  * Only for Access Level < 3
+  * Run when the "Add Job" button is clicked on main page
+  * Unhides the Add Job Inputs Div and hides this button
+* confirmAddJobButton()
+  * Only for Access Level < 3
+  * Run when "Add Job" button is clicked to save everything in the inputs to Firebase
+  * If successful, Runs cancelAddJobButton() and adds the Job to the View Table
+* cancelAddJobButton()
+  * Only for Access Level < 3
+  * Hides the Add Job Inputs Div, the Additional Contacts Header, and unhides the Add Job Button
+  * Sets all of the Add Job Inputs Div inputs to "";
+* addJobContactButton()
+  * Only for Access Level < 3
+  * Run when "Add Contractor Contact" Button is clicked
+  * Unhides the Additional Contacts Header
+  * Adds the name and number inputs to the "add-contacts" div
+* viewJob()
+  * Run when the "View More" icon is clicked in the same row as a job in the table
+  * Pops up a modal that fills in all information needed for a job
+  * Automatically adds input fields for the appropriate amount of Contractor Contacts
+* dismissViewJobModal()
+  * Run when the View Job Modal loses focus
+  * Resets the modal to it's initial state
+* editJobButton()
+  * Run when the "Edit Job" button on the modal is pressed
+  * Enables all inputs and shows the save, delete, and cancel buttons
+* deleteJobButton()
+  * Run when "Delete Job" button is clicked after trying to edit a job
+  * Pops up a confirm alert and if TRUE then removes the job from firebase
+* saveJobButton()
+  * Run when the "Save Job" button is clicked after trying to edit a job
+  * Saves all inputs to the appropriate places in Firebase
+
+***
+
+### Useful Scripts that can be used on ANY page when Logged In
 * getUserData()
   * Run when user data needs to be saved to localStorage
-* logout()
+* userLogout()
   * Run whenever anything with the ID "logout" is clicked
   * Logs the user out and removes saved localStorage items
   * Redirects to index
