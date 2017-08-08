@@ -129,12 +129,56 @@
 * saveJobButton()
   * Run when the "Save Job" button is clicked after trying to edit a job
   * Saves all inputs to the appropriate places in Firebase
+#### Report Templates
+* viewTemplates()
+  * Run when the Template page is loaded
+  * In the Template View Div, places a button for each Template Name
+  * When the button is clicked, a modal is opened that views all of the template fields
+* dismissViewTemplateModal()
+  * Run when the Template modal loses focus
+  * Closes and clears the modal
+* editViewTemplate()
+  * Run when the Edit Template button is clicked in the modal
+  * Hides the Template title and unhides an input with that name
+  * Enables all current inputs
+  * Unhides the "Add New Line" button for the modal
+* saveViewTemplate()
+  * Run when the Save Template button is clicked in the modal
+  * Re-saves everything to Firebase
+  * Removes the old copy of the template name
+* deleteViewTemplate()
+  * Run when the Delete Template button is clicked in the modal
+  * Removes the template from Firebase
+* newReportTemplate()
+  * Run when the New Template button is clicked
+  * Unhides the New Template Card and everything in it
+* newLineReportTemplate()
+  * Run when the New Line button is clicked in the New Template Card
+  * Creates and adds in a div that contains all the new input fields for a new section
+  * Creates a toggle that hides/shows the following for a template field
+    * Title
+    * Work Performed
+    * Cost Code
+* newModalLineReportTemplate()
+  * Run when the New Line button is clicked in the modal
+  * Same as newLineReportTemplate() function, but adds the div to the modal
+* saveNewReportTemplate()
+  * Run when the Save New Template button is clicked
+  * Saves everything to Firebase
+* cancelNewReportTemplate()
+  * Run when the Cancel New Template button is clicked
+  * Closes the New Template card and clears all fields for next use
 
 ***
 
 ### Useful Scripts that can be used on ANY page when Logged In
 * getUserData()
   * Run when user data needs to be saved to localStorage
+* enableInputs(enable, divName)
+  * Run when all inputs within a div need to be enabled/disabled
+  * divName is the name of the div that the inputs need to change
+  * if enable is true, inputs are enabled
+  * if enable is false, inputs are disabled
 * userLogout()
   * Run whenever anything with the ID "logout" is clicked
   * Logs the user out and removes saved localStorage items
