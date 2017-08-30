@@ -10,7 +10,7 @@ Welcome to the wydsodifficult.github.io wiki!
 * [Settings.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/settings.html)
 ## Operations:
 * [Operations-dashboard.html ~ Ongoing](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-dashboard.html)
-* [Operations-reports-new.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports-new.html)
+* [Operations-reports-new.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports-new.html)
 * [Operations-reports.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports.html)
 * [Operations-reports-templates.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports-templates.html)
 * [Operations-jobs.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-jobs.html)
@@ -20,7 +20,7 @@ Welcome to the wydsodifficult.github.io wiki!
 ## Employees
 * [Employees-dashboard.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-dashboard.html)
 * [Employees-dashboard.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-dashboard.html)
-* [Employees-reports-new.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-reports-new.html)
+* [Employees-reports-new.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-reports-new.html)
 * [Employees-reports-mine.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-reports-mine.html)
 * [Employees-profile.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-profile.html)
 * [Employees-reports.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-reports.html)
