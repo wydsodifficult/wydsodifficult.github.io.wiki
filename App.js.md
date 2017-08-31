@@ -168,6 +168,44 @@
 * cancelNewReportTemplate()
   * Run when the Cancel New Template button is clicked
   * Closes the New Template card and clears all fields for next use
+* viewNewTemplates()
+  * Run when the New Report Page is loaded (either operations or employees)
+  * Loads buttons for the report templates the company setup
+  * Fills in the selector for job names/job nums
+* onChangeReportSelectJobName()
+* onChangeReportSelectJobNum()
+  * When selecting a Job Name, will select it's respective Job Num and vice versa
+* calculateTimeDiff(template)
+  * Run when a start/end time is changed
+  * Calculates the time difference between two times
+  * "template" determines the type of calculation done
+  * If "template" is '0', then it calculates the difference between New Report Start and End Times
+    * If not NaN, then enables the save button
+* cancelNewReport()
+  * Run when the "Cancel" button is clicked
+  * Cancels the current Report being worked on
+  * Hides the report card
+  * Unhides the template chooser card
+* saveNewReport()
+  * Run when the "Save" button is clicked
+  * Saves everything to Firebase
+  * On success, runs cancelNewReport()
+* newReportSelect(name)
+  * Run when a template button is clicked
+  * "name" is the name of the template clicked
+  * If 'DPR' then shows the DPR Fields
+  * Else fills in the "template-fields" div with the custom fields
+* newReportReselect()
+  * Run when the Select Another Report button is clicked
+  * Unhides the Template Selector Card
+  * Only shown after a template has been chosen
+* newReportHideSelect()
+  * Run when the Report Hide Select Button is clicked
+  * Hides the shown Template Selector Card
+  * Only shown after newReportReselect() has been clicked
+* reportSetTechHours()
+  * Run when the "Set Employee's Hours" button is clicked
+  * Creates new inputs for hours that selected employees worked
 
 ***
 
@@ -185,6 +223,8 @@
   * Redirects to index
 * getTodaysDate()
   * Returns the current date in "year-month-day" ex. 2017-07-11
+* convertDate()
+  * returns any Date() in year-month-day
 * getLocalStorage()
   * Used in debugging to see what is saved in localStorage[]
 * createSecondFB()
