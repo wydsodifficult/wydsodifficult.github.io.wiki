@@ -19,7 +19,6 @@ Welcome to the wydsodifficult.github.io wiki!
 ***
 ## Employees
 * [Employees-dashboard.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-dashboard.html)
-* [Employees-dashboard.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-dashboard.html)
 * [Employees-reports-new.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-reports-new.html)
 * [Employees-reports-mine.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-reports-mine.html)
 * [Employees-profile.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/employees-profile.html)
