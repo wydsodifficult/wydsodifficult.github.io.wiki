@@ -11,7 +11,7 @@ Welcome to the wydsodifficult.github.io wiki!
 ## Operations:
 * [Operations-dashboard.html ~ Ongoing](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-dashboard.html)
 * [Operations-reports-new.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports-new.html)
-* [Operations-reports.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports.html)
+* [Operations-reports.html ~ 90% Complete pending Editing Viewed Reports](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports.html)
 * [Operations-reports-templates.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports-templates.html)
 * [Operations-jobs.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-jobs.html)
 * [Operations-seats.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-seats.html)
