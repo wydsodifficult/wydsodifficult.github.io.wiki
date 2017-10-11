@@ -7,7 +7,7 @@ Welcome to the wydsodifficult.github.io wiki!
 * [Login.html ~ 90% Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Login.html)
 * [Register.html ~ Complete awaiting Payments](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Register.html)
 * [Create-company-profile.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/Create-Company-Profile.html)
-* [Settings.html](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/settings.html)
+* [Settings.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/settings.html)
 ## Operations:
 * [Operations-dashboard.html ~ Ongoing](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-dashboard.html)
 * [Operations-reports-new.html ~ Complete](https://github.com/wydsodifficult/wydsodifficult.github.io/wiki/operations-reports-new.html)
